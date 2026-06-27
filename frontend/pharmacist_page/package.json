@@ -1,0 +1,12 @@
+{
+    "name": "medguardian-pharmacist",
+    "version": "1.0.0",
+    "scripts": {
+        "dev": "http-server . -p 3003 -c-1",
+        "build": "echo 'No build needed for static files'",
+        "preview": "http-server . -p 3003 -c-1"
+    },
+    "devDependencies": {
+        "http-server": "^14.1.1"
+    }
+}

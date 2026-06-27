@@ -1,0 +1,221 @@
+[
+  {
+    "file": "baby-3.jpg",
+    "text": "i   a  gd      cc  ue ou  wa mm  0    jis"
+  },
+  {
+    "file": "baby-4.jpg",
+    "text": "zp   seo deen ce pp  9  ee ze os  ea c oe     qqy   yu nliy    za se oi a   bs ap te a fy wo p oh   a te ie  wy  nn pr np a 4 a   i"
+  },
+  {
+    "file": "dia-1.jpg",
+    "text": "ber   ng    tl 6 n 4 syrup of hon  folic aig vitamin b12   zinc   w  rai  vim  he li sg 3      j     00m"
+  },
+  {
+    "file": "dia-2.jpg",
+    "text": "calcium  phosphorus      magnesium  zinc   b  vitamin d3 suspension en x calcimax p   hea   dt 2 rac   the liquid   eg n ca ic lue calcium  phosphor   e hesin b   magnesium  zinc     zinc   vitamin d3   itamin d3 suspensi    tohelp maintain   strong bones e fo help maintain ol strong bones n oy    q meyer yi vitabiotics",
+    "reason": "Target file exists"
+  },
+  {
+    "file": "inj-1.jpg",
+    "text": "i r gentamicin  fy clotrimazole an  lignocaine hc      1   beclomethasone rh dipropionate ar drops   1 0 g fab nf   me h fe a ei    i 4       5m",
+    "reason": "Target file exists"
+  },
+  {
+    "file": "inj-2.jpg",
+    "text": "jn  z 4 lds digene"
+  },
+  {
+    "file": "inj-3.jpg",
+    "text": "pr  fowler s       fowler s    digestive tonic    1 aids digestion     helps relieve gas  fowler s   sei foes  digestive tone   bed ny        wuss",
+    "reason": "Target file exists"
+  },
+  {
+    "file": "inj-4.jpg",
+    "text": "i be 100  sure germ defence antiseptic liquid kills kw   99 99  seo   sak re j indi eda asocuion 1 3220903",
+    "reason": "Target file exists"
+  },
+  {
+    "file": "misc-3.jpg",
+    "text": "c      e8ss ss oles",
+    "reason": "Target file exists"
+  },
+  {
+    "file": "ppe-2.jpg",
+    "text": "",
+    "reason": "Target file exists"
+  },
+  {
+    "file": "ppe-4.jpg",
+    "text": "bh  gmwelonc fale  ne iol silymarin with   b complex syrup h   silypure syrup j a    fe h silymarin with 5         b complex syrup   i  1 8silypure     s syrup jr ii po     i   pind  5   b  oa  a 7 200 ml"
+  },
+  {
+    "file": "ppe-5.jpg",
+    "text": "ay te ara"
+  },
+  {
+    "file": "resp-1.jpg",
+    "text": "voglibose tablets ip 0 3 mg vogroz 0 3",
+    "reason": "Target file exists"
+  },
+  {
+    "file": "resp-3.jpg",
+    "text": "thyroxine sodium thyronorm   pes"
+  },
+  {
+    "file": "srg-2.jpg",
+    "text": "3 no         1 cough s    reliefa  ambroxol hci    ove ll cough an   relief  mvea"
+  },
+  {
+    "file": "srg-3.jpg",
+    "text": "3  q   21 moove"
+  },
+  {
+    "file": "srg-4.jpg",
+    "text": "sic a 5         wy"
+  },
+  {
+    "file": "sup-1.jpg",
+    "text": "prous farle fol ack eis livogen  ferc",
+    "reason": "Target file exists"
+  },
+  {
+    "file": "sup-3.jpg",
+    "text": "any rng xx i y f 207 15 tablets gy calewdm with a      fitamin d3 tablets  a  g  ja    p   r  y  md   h   nn     if am     dn ls       y ce    cl   2 hb 3 a od 2   ng   5 8   s   3 gy je    3 lf  lar",
+    "reason": "Target file exists"
+  },
+  {
+    "file": "syr-2.jpg",
+    "text": "ned      aerp  ee 5 ml    cantomox d    eye drops  al x     ee oe moxifloxacin      dexamethasone        eye drops cantomox d    i  moxifloxacin   fh dexamethasone a  eye drops ag   10 1s",
+    "reason": "Target file exists"
+  },
+  {
+    "file": "syr-4.jpg",
+    "text": "x 3 sterile 10 ml   carborymethylcellulose 0 oo  i   eye drops ip  0 5  wi i s ho   n   teardrops   n iil nn lubricating gilli    ee u pemeonen  oa n   rom   a   nave   oh n annan   tearbrops i  7",
+    "reason": "Target file exists"
+  },
+  {
+    "file": "syr-5.jpg",
+    "text": "sterile 10 ml sodium  hyaluronate  eye drops  maxmoist 3    eye drops      eh il sre ont   z 4 fe fi ge   1 f x i  l be 0 s a iis  a",
+    "reason": "Target file exists"
+  },
+  {
+    "file": "tab-1.jpg",
+    "text": "nn 2       p sf   al      e  3 a phi a     ig 5 sd bs 8 4 z   wn tablets bp 200 400 600m8 a",
+    "reason": "Target file exists"
+  },
+  {
+    "file": "tab-10.jpg",
+    "text": "hd a   paracetamol oe tablets ip 500 mg pc pp sot d 1d i     paracemeter 500     tablets   5 bo iz vl",
+    "reason": "Target file exists"
+  },
+  {
+    "file": "tab-11.jpg",
+    "text": "5 lozenges for sore throats and mouth infections st i ep s   orange double antibacterial action   16 lozenges each lozenge contains  dichlorobenzyl alcohol 12mg   and amylmetacresol 6008 a a",
+    "reason": "Target file exists"
+  },
+  {
+    "file": "tab-13.jpg",
+    "text": "te       a wr 6 vs p  h      4 my on a arm         rviog tt me wl  zd 5 le en re sssr  st    ss hr nie c  ae  wm seer     ad  4 f  srnr anp hes  ad sly pt ar he rr ci ie   e  ee ee aa se fa gable er her l  er es so ie uf ma te ser ie st      mer  ly 4 oces   a arn lr se rss wi   pled  tr gs es thy  geotigen    yy ga hem    seen 3 5  e y sd y 3    stee       ew oq   et 3 is re   eere lh   sh      eeg   ce sr ters ice ey ea te se ee at es te tp ere ne i ry x ko",
+    "reason": "Target file exists"
+  },
+  {
+    "file": "tab-14.jpg",
+    "text": "a re loa al fli 8"
+  },
+  {
+    "file": "tab-15.jpg",
+    "text": "3   re   le   a 4          a  y      7a"
+  },
+  {
+    "file": "tab-16.jpg",
+    "text": "dermex  omen an antipsoric of great power 20g",
+    "reason": "Target file exists"
+  },
+  {
+    "file": "tab-17.jpg",
+    "text": "yo omidazole  itraconazole      clobetasol propionate cream domivaplus   jomitea ris   pr   ems",
+    "reason": "Target file exists"
+  },
+  {
+    "file": "tab-18.jpg",
+    "text": "5 3 fo  3   e     8  z oo 2   73 2  at  2 5 31 yer ey     isi clindamycin phosphate   nicotinamide gel clivagd n j  ro  stelon biotech pvt  ltd",
+    "reason": "Target file exists"
+  },
+  {
+    "file": "tab-19.jpg",
+    "text": "ems  ee oes i te"
+  },
+  {
+    "file": "tab-3.jpg",
+    "text": "nn 2       p sf   al      e  3 a phi a     ig 5 sd bs 8 4 z   wn tablets bp 200 400 600m8 a",
+    "reason": "Target file exists"
+  },
+  {
+    "file": "tab-4.jpg",
+    "text": "og  m    ul ul   106105   1 ol   reds ee c1 i predsun         a",
+    "reason": "Target file exists"
+  },
+  {
+    "file": "tab-5.jpg",
+    "text": "cv smdbesibbbcnticd lar shia caw me j true ds  ge ibuprofen and paracetamol tablets i     combiflam    anti inflammatory analgesic     ad g  rueme 780 tablets sanofi of ed a gn en ga      fe      if a nz pm nn oma   0 pr  on yan on po    0  pn oe os     5 ax viii a ete rte te fets th  pr er 2a",
+    "reason": "Target file exists"
+  },
+  {
+    "file": "tab-6.jpg",
+    "text": "ee     vertebrae  shoulder  a waist and legs joints  pf   sacry a discomtort  i 7 5 pain relief patch joint muscle pain relief patch   198   am  ab",
+    "reason": "Target file exists"
+  },
+  {
+    "file": "tab-7.jpg",
+    "text": "rb   diclofenac prolonged   release tablets  p   ustain elease  voveran sr i00 i ara3tet  th ar 900 zz u  novartis a lm   iv   at ty ld ft ae mre ely  7     cz  i 3   2 the     je i sy she  i off 2 le th a     we   siti   n sia of praesent eee er ee ery",
+    "reason": "Target file exists"
+  },
+  {
+    "file": "tab-8.jpg",
+    "text": "chr tericro vhrr eimited  aie   ix   dor sel ri  nein saami bord ret a it 2 0 rael ten ree 2h pa sir od ou 3 hi eb sie   oh o 650 bls  f i pe 25 y i 7 rb i pt da 8 by x i   5 d 7 brp   ol a 6 by 2 al 87 way yraracelamo    be nd eo wey af no  o01 eee a mr ee  ate  pi   be a 7 kot fal i a 75   we i fs wor be   7 ho sg  6 toi eea  z 2 17 ty be    zea s  ten  522 2     bo a dis fg ror  8   wy on y eb ablet con cl a   45 87   eon rr se 0 j ected b ag sle ga ge  i leetll ras ann ne ha wn fl yo yi bee inj rio sn bea 17  by vin  600 2012 ris 2  bs 52 722  4 cel 88 kd i pea ee pr ne bs limited   45 el tt   di ith   ge smcs a hasse is fa or r dokain si ef nt cp   zl   we f ay os   cr   5   a   a     br rs a i z f gee a  ee fe gl dl 2 ff na 4   3 vii 3 7 x  or te   a 2  pc 3 ee",
+    "reason": "Target file exists"
+  },
+  {
+    "file": "tab-9.jpg",
+    "text": "p dr reddy s q3    omeprazole capsules ip 20mg 4 fier lie ir 4                 4          n    na la ee te  pe igesules i2qmo ral sete bt fr or sole ala",
+    "reason": "Target file exists"
+  },
+  {
+    "file": "temp_ibuprofen_img.jpg",
+    "text": "nn 2       p sf   al      e  3 a phi a     ig 5 sd bs 8 4 z   wn tablets bp 200 400 600m8 a",
+    "reason": "Target file exists"
+  },
+  {
+    "file": "temp_omez_img.jpg",
+    "text": "p dr reddy s q3    omeprazole capsules ip 20mg 4 fier lie ir 4                 4          n    na la ee te  pe igesules i2qmo ral sete bt fr or sole ala",
+    "reason": "Target file exists"
+  },
+  {
+    "file": "wnd-1.jpg",
+    "text": "ia ife    y za"
+  },
+  {
+    "file": "wnd-2.jpg",
+    "text": "g   sn 2             ud 3"
+  },
+  {
+    "file": "wnd-3.jpg",
+    "text": "glucon oflq     8       22  i a br 5 4 j 3 v8 ss pk",
+    "reason": "Target file exists"
+  },
+  {
+    "file": "wnd-5.jpg",
+    "text": "4 sn  f a y i wv 4"
+  },
+  {
+    "file": "wnd-6.jpg",
+    "text": "iit ee ae     y  2 2 ww     se vi fy   vo       y     a sao  9 j ao   y   lies i t",
+    "reason": "Target file exists"
+  },
+  {
+    "file": "wom-3.jpg",
+    "text": "taam 22  pa apy a fay 0 oe sta oa aa  ee       my stat n   ye n  tol  as   dl b   7 sly bd gore  wot ay a   pros     ca 1     s t",
+    "reason": "Target file exists"
+  }
+]

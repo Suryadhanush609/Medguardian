@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Mapping Debugger</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 p-8">
+    <div class="max-w-7xl mx-auto">
+        <h1 class="text-3xl font-bold mb-8 text-slate-800">Medicine Image Mapping</h1>
+        <div id="grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6"></div>
+    </div>
+
+    <!-- Load Store Data (Mocking the structure for this standalone viewer) -->
+    <script type="module">
+        // Import store didn't work in standalone HTML easily without build step, so defining minimal data here 
+        // OR fetching from the running app if possible. 
+        // Simplest: Just iterating the known ID ranges.
+
+        const categories = {
+            'tab': 10, // checking 1-10
+            'syr': 4,
+            'inj': 2,
+            'srg': 1,
+            'wnd': 5,
+            'ppe': 4,
+            'baby': 1,
+            'wom': 1,
+            'dia': 1,
+            'misc': 1,
+            'sup': 3
+        };
+
+        const container = document.getElementById('grid');
+
+        // We will just list files that exist. 
+        // Since we don't have the backend listing, we will generate anticipated paths.
+
+        const generateCard = (id, nameHint) => {
+            const div = document.createElement('div');
+            div.className = "bg-white p-4 rounded-xl shadow-sm border border-slate-200 flex flex-col items-center";
+            div.innerHTML = `
+                <div class="w-full h-48 bg-slate-100 rounded-lg check-pattern mb-3 overflow-hidden relative group">
+                    <img src="/images/${id}.jpg" class="w-full h-full object-contain group-hover:scale-110 transition-transform" 
+                         onerror="this.src='https://via.placeholder.com/150?text=Missing'">
+                    <div class="absolute top-2 right-2 bg-black/70 text-white text-xs px-2 py-1 rounded font-mono">
+                        ${id}.jpg
+                    </div>
+                </div>
+                <h3 class="font-bold text-slate-900">${id}</h3>
+                <p class="text-xs text-slate-500 mt-1">Check if this image matches the ID</p>
+            `;
+            container.appendChild(div);
+        };
+
+        // Generate for all possible IDs based on store.ts count
+        // Tabs 1-10
+        for (let i = 1; i <= 15; i++) generateCard(`tab-${i}`);
+        for (let i = 1; i <= 5; i++) generateCard(`syr-${i}`);
+        for (let i = 1; i <= 3; i++) generateCard(`inj-${i}`);
+        generateCard('srg-1');
+        for (let i = 1; i <= 6; i++) generateCard(`wnd-${i}`);
+        for (let i = 1; i <= 5; i++) generateCard(`ppe-${i}`);
+        generateCard('baby-1');
+        generateCard('wom-1');
+        generateCard('dia-1');
+        generateCard('misc-1');
+        for (let i = 1; i <= 5; i++) generateCard(`sup-${i}`);
+
+    </script>
+    <style>
+        .check-pattern {
+            background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+            background-size: 10px 10px;
+        }
+    </style>
+</body>
+
+</html>

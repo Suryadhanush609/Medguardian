@@ -1,0 +1,87 @@
+[
+  {
+    "old": "baby-1.jpg",
+    "new": "amoxicillin.jpg",
+    "medicine": "Amoxicillin"
+  },
+  {
+    "old": "baby-2.jpg",
+    "new": "ors.jpg",
+    "medicine": "ORS"
+  },
+  {
+    "old": "dia-3.jpg",
+    "new": "paracetamol.jpg",
+    "medicine": "Paracetamol"
+  },
+  {
+    "old": "misc-1.jpg",
+    "new": "savlon.jpg",
+    "medicine": "Savlon"
+  },
+  {
+    "old": "misc-2.jpg",
+    "new": "bp_tablets.jpg",
+    "medicine": "BP tablets"
+  },
+  {
+    "old": "ppe-1.jpg",
+    "new": "crepe_bandage.jpg",
+    "medicine": "Crepe bandage"
+  },
+  {
+    "old": "ppe-3.jpg",
+    "new": "insulin_injection.jpg",
+    "medicine": "Insulin injection"
+  },
+  {
+    "old": "resp-2.jpg",
+    "new": "ranitidine.jpg",
+    "medicine": "Ranitidine"
+  },
+  {
+    "old": "srg-1.jpg",
+    "new": "dettol.jpg",
+    "medicine": "Dettol"
+  },
+  {
+    "old": "sup-2.jpg",
+    "new": "omeprazole.jpg",
+    "medicine": "Omeprazole"
+  },
+  {
+    "old": "syr-1.jpg",
+    "new": "eye_drops.jpg",
+    "medicine": "Eye drops"
+  },
+  {
+    "old": "syr-3.jpg",
+    "new": "ear_drops.jpg",
+    "medicine": "Ear drops"
+  },
+  {
+    "old": "tab-12.jpg",
+    "new": "aspirin.jpg",
+    "medicine": "Aspirin"
+  },
+  {
+    "old": "tab-2.jpg",
+    "new": "azithromycin.jpg",
+    "medicine": "Azithromycin"
+  },
+  {
+    "old": "wnd-4.jpg",
+    "new": "gauze_pads.jpg",
+    "medicine": "Gauze pads"
+  },
+  {
+    "old": "wom-1.jpg",
+    "new": "cetirizine.jpg",
+    "medicine": "Cetirizine"
+  },
+  {
+    "old": "wom-2.jpg",
+    "new": "pantoprazole.jpg",
+    "medicine": "Pantoprazole"
+  }
+]

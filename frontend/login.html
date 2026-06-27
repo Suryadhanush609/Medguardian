@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MedGuardian - Login</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .login-container {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+      width: 100%;
+      max-width: 450px;
+      padding: 40px;
+      animation: slideIn 0.3s ease-out;
+    }
+
+    @keyframes slideIn {
+      from {
+        opacity: 0;
+        transform: translateY(-20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .login-header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .logo {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    .login-header h1 {
+      color: #333;
+      font-size: 28px;
+      margin-bottom: 8px;
+    }
+
+    .login-header p {
+      color: #666;
+      font-size: 14px;
+    }
+
+    .role-selector {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 30px;
+      border-bottom: 2px solid #f0f0f0;
+      padding-bottom: 20px;
+    }
+
+    .role-btn {
+      flex: 1;
+      padding: 12px;
+      border: none;
+      background: #f5f5f5;
+      color: #666;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    .role-btn.active {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+    }
+
+    .role-btn:hover:not(.active) {
+      background: #efefef;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      color: #333;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 12px;
+      border: 2px solid #e0e0e0;
+      border-radius: 8px;
+      font-size: 14px;
+      transition: all 0.3s ease;
+      font-family: inherit;
+    }
+
+    .form-group input:focus {
+      outline: none;
+      border-color: #667eea;
+      box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    }
+
+    .alternate-field {
+      display: none;
+      margin-bottom: 20px;
+    }
+
+    .alternate-field.show {
+      display: block;
+    }
+
+    .error-message {
+      display: none;
+      background: #fee;
+      color: #c33;
+      padding: 12px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      font-size: 14px;
+      border-left: 4px solid #c33;
+    }
+
+    .error-message.show {
+      display: block;
+    }
+
+    .success-message {
+      display: none;
+      background: #efe;
+      color: #3c3;
+      padding: 12px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      font-size: 14px;
+      border-left: 4px solid #3c3;
+    }
+
+    .success-message.show {
+      display: block;
+    }
+
+    .login-btn {
+      width: 100%;
+      padding: 14px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      margin-top: 10px;
+    }
+
+    .login-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+    }
+
+    .login-btn:active {
+      transform: translateY(0);
+    }
+
+    .login-btn:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .loading {
+      display: none;
+      text-align: center;
+      color: #999;
+      font-size: 14px;
+      margin-top: 10px;
+    }
+
+    .loading.show {
+      display: block;
+    }
+
+    .register-link {
+      text-align: center;
+      margin-top: 20px;
+      color: #666;
+      font-size: 14px;
+    }
+
+    .register-link a {
+      color: #667eea;
+      text-decoration: none;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .register-link a:hover {
+      text-decoration: underline;
+    }
+
+    .divider {
+      text-align: center;
+      margin: 20px 0;
+      color: #ccc;
+      font-size: 12px;
+    }
+
+    .test-credentials {
+      background: #f9f9f9;
+      padding: 12px;
+      border-radius: 8px;
+      margin-top: 20px;
+      font-size: 12px;
+      color: #666;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+    }
+
+    .test-credentials.show {
+      max-height: 200px;
+    }
+
+    .test-credentials p {
+      margin: 6px 0;
+      margin-left: 10px;
+    }
+
+    @media (max-width: 480px) {
+      .login-container {
+        margin: 20px;
+        padding: 30px 20px;
+      }
+
+      .login-header h1 {
+        font-size: 24px;
+      }
+
+      .role-selector {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="login-container">
+    <div class="login-header">
+      <div class="logo">💊</div>
+      <h1>MedGuardian</h1>
+      <p>Medicine Delivery System</p>
+    </div>
+
+    <div id="errorMessage" class="error-message"></div>
+    <div id="successMessage" class="success-message"></div>
+
+    <div class="role-selector">
+      <button class="role-btn active" data-role="user">
+        👤 User
+      </button>
+      <button class="role-btn" data-role="pharmacist">
+        💼 Pharmacist
+      </button>
+      <button class="role-btn" data-role="delivery_agent">
+        🚗 Driver
+      </button>
+    </div>
+
+    <form id="loginForm">
+      <!-- Email field (all roles) -->
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input 
+          type="email" 
+          id="email" 
+          name="email" 
+          placeholder="Enter your email"
+          required
+        >
+      </div>
+
+      <!-- Phone field (for users) -->
+      <div class="form-group alternate-field show" id="phoneField">
+        <label for="phone">Phone Number (Optional)</label>
+        <input 
+          type="tel" 
+          id="phone" 
+          name="phone" 
+          placeholder="Enter your phone number"
+        >
+      </div>
+
+      <!-- Password field -->
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input 
+          type="password" 
+          id="password" 
+          name="password" 
+          placeholder="Enter your password"
+          required
+        >
+      </div>
+
+      <button type="submit" class="login-btn" id="loginBtn">
+        Login
+      </button>
+
+      <div class="loading" id="loading">
+        <span>⏳ Logging in...</span>
+      </div>
+    </form>
+
+    <div class="divider">OR</div>
+
+    <div class="register-link">
+      Don't have an account? 
+      <a id="registerLink" href="#register">Register here</a>
+    </div>
+
+    <div class="test-credentials" id="testCredentials">
+      <p><strong>Test Credentials (for demo):</strong></p>
+      <p id="testCredsUser"></p>
+      <p id="testCredsPharmacist"></p>
+      <p id="testCredsDriver"></p>
+    </div>
+  </div>
+
+  <script>
+    const API_BASE_URL = 'http://localhost:5000/api';
+    let currentRole = 'user';
+
+    // Role selector
+    document.querySelectorAll('.role-btn').forEach(btn => {
+      btn.addEventListener('click', function() {
+        document.querySelectorAll('.role-btn').forEach(b => b.classList.remove('active'));
+        this.classList.add('active');
+        currentRole = this.dataset.role;
+
+        // Show/hide phone field based on role
+        const phoneField = document.getElementById('phoneField');
+        if (currentRole === 'user') {
+          phoneField.classList.add('show');
+        } else {
+          phoneField.classList.remove('show');
+        }
+
+        // Update test credentials display
+        updateTestCredentials();
+      });
+    });
+
+    function showError(message) {
+      const errorMsg = document.getElementById('errorMessage');
+      errorMsg.textContent = message;
+      errorMsg.classList.add('show');
+      setTimeout(() => errorMsg.classList.remove('show'), 5000);
+    }
+
+    function showSuccess(message) {
+      const successMsg = document.getElementById('successMessage');
+      successMsg.textContent = message;
+      successMsg.classList.add('show');
+      setTimeout(() => successMsg.classList.remove('show'), 5000);
+    }
+
+    function updateTestCredentials() {
+      const credsDiv = document.getElementById('testCredentials');
+      
+      const testData = {
+        user: { email: 'rajesh@example.com', phone: '9876543210', password: 'password123' },
+        pharmacist: { email: 'anil.pharma@example.com', password: 'password123' },
+        delivery_agent: { email: 'ravi.delivery@example.com', phone: '9876543220', password: 'password123' }
+      };
+
+      if (currentRole === 'user') {
+        document.getElementById('testCredsUser').textContent = `User: ${testData.user.email} | Phone: ${testData.user.phone} | Password: ${testData.user.password}`;
+      } else if (currentRole === 'pharmacist') {
+        document.getElementById('testCredsPharmacist').textContent = `Pharmacist: ${testData.pharmacist.email} | Password: ${testData.pharmacist.password}`;
+      } else if (currentRole === 'delivery_agent') {
+        document.getElementById('testCredsDriver').textContent = `Driver: ${testData.delivery_agent.email} | Phone: ${testData.delivery_agent.phone} | Password: ${testData.delivery_agent.password}`;
+      }
+
+      credsDiv.classList.add('show');
+    }
+
+    // Form submission
+    document.getElementById('loginForm').addEventListener('submit', async function(e) {
+      e.preventDefault();
+
+      const email = document.getElementById('email').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const password = document.getElementById('password').value;
+
+      if (!email || !password) {
+        showError('Please fill in all required fields');
+        return;
+      }
+
+      const loginBtn = document.getElementById('loginBtn');
+      const loading = document.getElementById('loading');
+      loginBtn.disabled = true;
+      loading.classList.add('show');
+
+      try {
+        const response = await fetch(`${API_BASE_URL}/auth/login`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            email,
+            phone: currentRole === 'user' ? phone : undefined,
+            password,
+            role: currentRole
+          })
+        });
+
+        const data = await response.json();
+
+        if (!data.success) {
+          showError(data.message || 'Login failed');
+          return;
+        }
+
+        // Store auth data
+        localStorage.setItem('medguardian_token', data.token);
+        localStorage.setItem('medguardian_user', JSON.stringify(data.user));
+        localStorage.setItem('medguardian_role', currentRole);
+
+        showSuccess('Login successful! Redirecting...');
+
+        // Redirect based on role
+        setTimeout(() => {
+          if (currentRole === 'user') {
+            window.location.href = '/user/dashboard.html';
+          } else if (currentRole === 'pharmacist') {
+            window.location.href = '/pharmacist/dashboard.html';
+          } else if (currentRole === 'delivery_agent') {
+            window.location.href = '/driver/dashboard.html';
+          }
+        }, 1500);
+
+      } catch (error) {
+        console.error('Login error:', error);
+        showError('An error occurred. Please try again.');
+      } finally {
+        loginBtn.disabled = false;
+        loading.classList.remove('show');
+      }
+    });
+
+    // Initialize
+    document.getElementById('testCredentials').classList.add('show');
+    updateTestCredentials();
+
+    // Redirect if already logged in
+    const token = localStorage.getItem('medguardian_token');
+    const role = localStorage.getItem('medguardian_role');
+    if (token && role) {
+      if (role === 'user') {
+        window.location.href = '/user/dashboard.html';
+      } else if (role === 'pharmacist') {
+        window.location.href = '/pharmacist/dashboard.html';
+      } else if (role === 'delivery_agent') {
+        window.location.href = '/driver/dashboard.html';
+      }
+    }
+  </script>
+</body>
+</html>

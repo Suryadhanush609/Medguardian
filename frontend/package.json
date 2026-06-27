@@ -1,0 +1,34 @@
+{
+  "name": "medguardian-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MedGuardian Frontend - Shared workspace for all frontend applications",
+  "scripts": {
+    "dev": "concurrently \"cd User && npm run dev\" \"cd Delivery_agent && npm run dev\" \"cd pharmacist_page && npm run dev\" --names \"User,Delivery,Pharmacist\" --prefix-colors \"cyan,yellow,magenta\"",
+    "install:all": "npm install",
+    "clean:modules": "powershell -Command \"Remove-Item -Path User/node_modules,Delivery_agent/node_modules,pharmacist_page/node_modules -Recurse -Force -ErrorAction SilentlyContinue\"",
+    "build:all": "npm run build --workspaces"
+  },
+  "workspaces": [
+    "User",
+    "Delivery_agent",
+    "pharmacist_page"
+  ],
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "vite": "^6.2.0",
+    "typescript": "~5.8.2",
+    "@types/node": "^22.14.0"
+  },
+  "dependencies": {
+    "@google/genai": "latest"
+  },
+  "keywords": [
+    "pharmacy",
+    "medicine",
+    "delivery",
+    "healthcare"
+  ],
+  "author": "",
+  "license": "MIT"
+}

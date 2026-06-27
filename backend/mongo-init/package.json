@@ -1,0 +1,14 @@
+{
+  "name": "medguardian-seeder",
+  "version": "1.0.0",
+  "description": "Database seeding script for MedGuardian",
+  "type": "module",
+  "main": "seed.js",
+  "scripts": {
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "mongoose": "^7.5.0",
+    "bcryptjs": "^2.4.3"
+  }
+}

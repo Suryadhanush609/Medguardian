@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search - MedGuardian Pharmacist Portal</title>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles/variables.css">
+  <link rel="stylesheet" href="styles/reset.css">
+  <link rel="stylesheet" href="styles/global.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/layout.css">
+  <link rel="stylesheet" href="styles/widgets.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header-content">
+      <div class="header-left">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">M</div>
+          <span>MedGuardian | Quantum Care</span>
+        </a>
+
+        <nav class="nav-menu">
+          <a href="#" class="nav-item" data-page="index">
+            <span class="nav-item-icon">🏠</span>
+            <span>Home</span>
+          </a>
+          <a href="#" class="nav-item" data-page="inventory">
+            <span class="nav-item-icon">📦</span>
+            <span>Inventory</span>
+          </a>
+          <a href="#" class="nav-item" data-page="orders">
+            <span class="nav-item-icon">📋</span>
+            <span>Orders</span>
+          </a>
+          <a href="#" class="nav-item" data-page="dispatch">
+            <span class="nav-item-icon">⚡</span>
+            <span>Dispatch</span>
+          </a>
+          <a href="#" class="nav-item active" data-page="search">
+            <span class="nav-item-icon">🔍</span>
+            <span>Search</span>
+          </a>
+          <a href="#" class="nav-item" data-page="reports">
+            <span class="nav-item-icon">📊</span>
+            <span>Reports</span>
+          </a>
+          <a href="#" class="nav-item" data-page="settings">
+            <span class="nav-item-icon">⚙️</span>
+            <span>Settings</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="header-right">
+        <button class="icon-button" title="Notifications">
+          🔔
+          <span class="badge-notification">3</span>
+        </button>
+
+        <div class="dropdown">
+          <div class="user-menu">
+            <div class="avatar">SJ</div>
+            <span class="user-name">Sarah J</span>
+            <span style="margin-left: 4px;">▼</span>
+          </div>
+          <div class="dropdown-content">
+            <a href="#" class="dropdown-item" onclick="app.navigateTo('settings'); return false;">Profile Settings</a>
+            <div class="dropdown-divider"></div>
+            <a href="#" class="dropdown-item" data-action="logout">Logout</a>
+          </div>
+        </div>
+
+        <button class="hamburger">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-content"></main>
+
+  <!-- Scripts -->
+  <script src="js/utils.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/modals.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

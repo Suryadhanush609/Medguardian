@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MedGuardian Driver Portal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #f1f5f9;
+      }
+      .glass-panel {
+        background: rgba(255, 255, 255, 0.9);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+      }
+      .hide-scrollbar::-webkit-scrollbar {
+          display: none;
+      }
+      .hide-scrollbar {
+          -ms-overflow-style: none;
+          scrollbar-width: none;
+      }
+      /* OTP Input Styles */
+      .otp-input:focus {
+        border-color: #2563EB;
+        box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.2);
+        outline: none;
+      }
+
+      /* Animation Keyframes */
+      @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      @keyframes slideUp {
+        from { transform: translateY(20px); opacity: 0; }
+        to { transform: translateY(0); opacity: 1; }
+      }
+      @keyframes zoomIn {
+        from { transform: scale(0); opacity: 0; }
+        to { transform: scale(1); opacity: 1; }
+      }
+
+      /* Map Driver Marker Pulse - Premium Blue Dot */
+      .driver-marker-pulse {
+        background: linear-gradient(135deg, #3B82F6 0%, #1D4ED8 100%);
+        border: 3px solid white;
+        border-radius: 50%;
+        width: 12px !important;
+        height: 12px !important;
+        box-shadow: 0 2px 8px rgba(59, 130, 246, 0.4), 0 0 0 0 rgba(59, 130, 246, 0.7);
+        animation: pulse-driver 2s infinite;
+        position: relative;
+      }
+      
+      @keyframes pulse-driver {
+        0% {
+          box-shadow: 0 2px 8px rgba(59, 130, 246, 0.4), 0 0 0 0 rgba(59, 130, 246, 0.8);
+          transform: scale(1);
+        }
+        50% {
+          box-shadow: 0 2px 8px rgba(59, 130, 246, 0.4), 0 0 0 8px rgba(59, 130, 246, 0.1);
+        }
+        100% {
+          box-shadow: 0 2px 8px rgba(59, 130, 246, 0.4), 0 0 0 0 rgba(59, 130, 246, 0);
+          transform: scale(1);
+        }
+      }
+
+      /* Destination Marker Pin - Premium Red */
+      .destination-marker {
+        width: 28px !important;
+        height: 32px !important;
+        background: linear-gradient(135deg, #EF4444 0%, #DC2626 100%);
+        border-radius: 50% 50% 50% 0;
+        transform: rotate(-45deg);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 4px 12px rgba(239, 68, 68, 0.3);
+        border: 2px solid white;
+      }
+      
+      .destination-marker::after {
+        content: '';
+        width: 6px;
+        height: 6px;
+        background: white;
+        border-radius: 50%;
+        position: absolute;
+        transform: rotate(45deg);
+      }
+
+      /* Custom Leaflet Map Styles */
+      #map-container {
+        width: 100%;
+        height: 100%;
+        border-radius: 2rem 2rem 0 0;
+        background: linear-gradient(135deg, #e5e7eb 0%, #f3f4f6 100%);
+        font-family: 'Inter', sans-serif;
+        position: relative;
+      }
+      
+      /* Leaflet Container Overrides */
+      .leaflet-container {
+        background: linear-gradient(135deg, #e5e7eb 0%, #f3f4f6 100%) !important;
+        font-family: 'Inter', sans-serif !important;
+        border-radius: 2rem 2rem 0 0 !important;
+      }
+
+      /* OpenStreetMap Tile Enhancements */
+      .osm-tiles {
+        filter: saturate(1.1) brightness(1.05) contrast(1.05);
+      }
+
+      /* Leaflet Popup Styling */
+      .leaflet-popup-content-wrapper {
+        background-color: white !important;
+        border-radius: 0.75rem !important;
+        font-family: 'Inter', sans-serif !important;
+      }
+
+      .leaflet-popup-tip {
+        background-color: white !important;
+      }
+
+      /* Leaflet Control Styling */
+      .leaflet-control {
+        border-radius: 0.5rem !important;
+      }
+
+      .leaflet-control-zoom a {
+        width: 36px !important;
+        height: 36px !important;
+        line-height: 36px !important;
+        font-size: 14px !important;
+        color: #0B1C3E !important;
+        background-color: white !important;
+        border: 1px solid #e2e8f0 !important;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05) !important;
+      }
+
+      .leaflet-control-zoom a:hover {
+        background-color: #f1f5f9 !important;
+      }
+    </style>
+    <script type="importmap">
+    {
+      "imports": {
+        "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0"
+      }
+    }
+    </script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-slate-50 text-slate-900 h-screen overflow-hidden flex flex-col">
+    <div id="root" class="flex-1 flex flex-col h-full overflow-hidden relative"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "name": "@medguardian/shared",
+  "version": "1.0.0",
+  "description": "Shared utilities and configurations for MedGuardian backend services",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "mongoose": "^8.0.0",
+    "redis": "^4.6.0",
+    "amqplib": "^0.10.3",
+    "jsonwebtoken": "^9.0.2",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.3.1",
+    "winston": "^3.11.0"
+  },
+  "keywords": ["shared", "utilities"],
+  "author": "",
+  "license": "MIT"
+}

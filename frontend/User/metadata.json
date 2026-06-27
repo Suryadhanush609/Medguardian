@@ -1,0 +1,8 @@
+{
+  "name": "MedGuardian",
+  "description": "A premium, AI-powered medical intelligence platform for instant access to essential medicines, pharmacies, and 24/7 doctor support.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}

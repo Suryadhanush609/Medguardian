@@ -1,0 +1,559 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Surya User",
+      "phone": "9999999999",
+      "password": "password",
+      "role": "user",
+      "addresses": [
+        {
+          "id": "addr1",
+          "label": "Home",
+          "street": "123 Main St, Bangalore",
+          "city": "Bangalore",
+          "zip": "560001",
+          "isDefault": true
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "name": "Demo User",
+      "phone": "9876543210",
+      "password": "password",
+      "role": "user",
+      "addresses": [
+        {
+          "id": "addr2",
+          "label": "Home",
+          "street": "456 Park Avenue, Indiranagar",
+          "city": "Bangalore",
+          "zip": "560038",
+          "isDefault": true
+        }
+      ]
+    }
+  ],
+  "pharmacists": [
+    {
+      "id": "p1",
+      "username": "pharma1",
+      "password": "password",
+      "name": "MedLife Pharmacist",
+      "pharmacyName": "MedLife Central",
+      "role": "pharmacist",
+      "location": {
+        "lat": 12.9716,
+        "lng": 77.5946
+      }
+    }
+  ],
+  "drivers": [
+    {
+      "id": "d1",
+      "username": "driver1",
+      "password": "password",
+      "name": "Rajesh Kumar",
+      "role": "driver",
+      "phone": "9876543210",
+      "status": "available",
+      "location": {
+        "lat": 12.975,
+        "lng": 77.6
+      }
+    },
+    {
+      "id": "d2",
+      "username": "driver2",
+      "password": "password",
+      "name": "Suresh Reddy",
+      "role": "driver",
+      "phone": "8765432109",
+      "status": "busy",
+      "location": {
+        "lat": 12.98,
+        "lng": 77.61
+      }
+    }
+  ],
+  "medicines": [
+    {
+      "id": "tab-1",
+      "name": "Paracetamol",
+      "description": "For fever and mild pain relief.",
+      "price": 30,
+      "category": "Tablets",
+      "stock": 500,
+      "variants": [
+        "500mg",
+        "650mg"
+      ],
+      "tags": [
+        "fever",
+        "dolo",
+        "pain",
+        "headache"
+      ],
+      "image": "/images/tab-10.jpg"
+    },
+    {
+      "id": "tab-2",
+      "name": "Dolo 650",
+      "description": "High strength paracetamol for fever.",
+      "price": 35,
+      "category": "Tablets",
+      "stock": 400,
+      "tags": [
+        "fever",
+        "paracetamol",
+        "pain"
+      ],
+      "image": "/images/dolo_650.png"
+    },
+    {
+      "id": "tab-3",
+      "name": "Ibuprofen",
+      "description": "Anti-inflammatory for pain.",
+      "price": 40,
+      "category": "Tablets",
+      "stock": 300,
+      "variants": [
+        "200mg",
+        "400mg"
+      ],
+      "tags": [
+        "pain",
+        "inflammation",
+        "brufen"
+      ],
+      "image": "/images/ibuprofen.png"
+    },
+    {
+      "id": "tab-4",
+      "name": "Aspirin",
+      "description": "Pain relief and blood thinner.",
+      "price": 20,
+      "category": "Tablets",
+      "stock": 200,
+      "variants": [
+        "75mg",
+        "150mg"
+      ],
+      "tags": [
+        "pain",
+        "blood thinner",
+        "heart"
+      ],
+      "image": "/images/aspirin.jpg"
+    },
+    {
+      "id": "tab-5",
+      "name": "Cetirizine",
+      "description": "Antihistamine for allergies.",
+      "price": 25,
+      "category": "Tablets",
+      "stock": 350,
+      "tags": [
+        "allergy",
+        "cold",
+        "sneeze"
+      ],
+      "image": "/images/cetirizine.jpg"
+    },
+    {
+      "id": "tab-6",
+      "name": "Azithromycin",
+      "description": "Antibiotic for bacterial infections.",
+      "price": 120,
+      "category": "Tablets",
+      "stock": 100,
+      "variants": [
+        "250mg",
+        "500mg"
+      ],
+      "prescriptionRequired": true,
+      "tags": [
+        "antibiotic",
+        "infection",
+        "throat"
+      ],
+      "image": "/images/azithromycin.jpg"
+    },
+    {
+      "id": "tab-7",
+      "name": "Amoxicillin",
+      "description": "Broad spectrum antibiotic.",
+      "price": 90,
+      "category": "Tablets",
+      "stock": 120,
+      "variants": [
+        "250mg",
+        "500mg"
+      ],
+      "prescriptionRequired": true,
+      "tags": [
+        "antibiotic",
+        "infection"
+      ],
+      "image": "/images/amoxicillin.jpg"
+    },
+    {
+      "id": "tab-8",
+      "name": "Metformin",
+      "description": "Control high blood sugar.",
+      "price": 45,
+      "category": "Tablets",
+      "stock": 200,
+      "variants": [
+        "500mg",
+        "1000mg"
+      ],
+      "prescriptionRequired": true,
+      "tags": [
+        "diabetes",
+        "sugar"
+      ],
+      "image": "/images/tab-1.jpg"
+    },
+    {
+      "id": "tab-9",
+      "name": "Pantoprazole",
+      "description": "For acidity and heartburn.",
+      "price": 70,
+      "category": "Tablets",
+      "stock": 250,
+      "variants": [
+        "40mg"
+      ],
+      "tags": [
+        "gastric",
+        "acidity",
+        "gas"
+      ],
+      "image": "/images/pantoprazole.jpg"
+    },
+    {
+      "id": "syr-1",
+      "name": "Benadryl Cough Syrup",
+      "description": "For dry cough relief.",
+      "price": 110,
+      "category": "Syrups",
+      "stock": 150,
+      "variants": [
+        "50ml",
+        "100ml"
+      ],
+      "tags": [
+        "cough",
+        "cold"
+      ],
+      "image": "/images/srg-2.jpg"
+    },
+    {
+      "id": "syr-2",
+      "name": "Digene",
+      "description": "Antacid syrup for acidity.",
+      "price": 130,
+      "category": "Syrups",
+      "stock": 180,
+      "variants": [
+        "Mint",
+        "Orange"
+      ],
+      "tags": [
+        "acidity",
+        "gas",
+        "digestive"
+      ],
+      "image": "/images/inj-2.jpg"
+    },
+    {
+      "id": "syr-3",
+      "name": "Zincovit Syrup",
+      "description": "Multivitamin supplement.",
+      "price": 150,
+      "category": "Syrups",
+      "stock": 120,
+      "tags": [
+        "vitamin",
+        "strength",
+        "immunity"
+      ],
+      "image": "/images/dia-2.jpg"
+    },
+    {
+      "id": "syr-4",
+      "name": "Paracetamol Syrup",
+      "description": "Fever relief for kids.",
+      "price": 60,
+      "category": "Syrups",
+      "stock": 100,
+      "tags": [
+        "fever",
+        "kids",
+        "pain"
+      ],
+      "image": "/images/paracetamol.jpg"
+    },
+    {
+      "id": "inj-1",
+      "name": "Insulin Injection",
+      "description": "Rapid acting insulin.",
+      "price": 450,
+      "category": "Injections",
+      "stock": 50,
+      "variants": [
+        "10ml",
+        "3ml Pen"
+      ],
+      "prescriptionRequired": true,
+      "tags": [
+        "diabetes",
+        "sugar",
+        "insulin"
+      ],
+      "image": "/images/insulin_injection.jpg"
+    },
+    {
+      "id": "inj-2",
+      "name": "Vitamin B12 Injection",
+      "description": "For nerve health.",
+      "price": 80,
+      "category": "Injections",
+      "stock": 60,
+      "prescriptionRequired": true,
+      "tags": [
+        "vitamin",
+        "nerve"
+      ],
+      "image": "/images/dia-1.jpg"
+    },
+    {
+      "id": "srg-1",
+      "name": "Disposable Syringe",
+      "description": "Sterile syringe with needle.",
+      "price": 15,
+      "category": "Medical Devices",
+      "stock": 500,
+      "variants": [
+        "1ml",
+        "2ml",
+        "5ml",
+        "10ml"
+      ],
+      "tags": [
+        "injection",
+        "needle",
+        "serinj",
+        "syringe"
+      ],
+      "image": "/images/srg-1.jpg"
+    },
+    {
+      "id": "wnd-1",
+      "name": "Cotton Roll",
+      "description": "Absorbent surgical cotton.",
+      "price": 45,
+      "category": "First Aid",
+      "stock": 300,
+      "variants": [
+        "50g",
+        "100g",
+        "500g"
+      ],
+      "tags": [
+        "dressing",
+        "wound",
+        "cleaning"
+      ],
+      "image": "/images/wnd-1.jpg"
+    },
+    {
+      "id": "wnd-3",
+      "name": "Band-Aid",
+      "description": "Adhesive bandage strips.",
+      "price": 30,
+      "category": "First Aid",
+      "stock": 500,
+      "tags": [
+        "cut",
+        "wound"
+      ],
+      "image": "/images/wnd-3.jpg"
+    },
+    {
+      "id": "wnd-5",
+      "name": "Dettol Liquid",
+      "description": "Antiseptic disinfectant.",
+      "price": 150,
+      "category": "First Aid",
+      "stock": 200,
+      "variants": [
+        "100ml",
+        "250ml"
+      ],
+      "tags": [
+        "clean",
+        "disinfectant"
+      ],
+      "image": "/images/dettol.jpg"
+    },
+    {
+      "id": "ppe-1",
+      "name": "N95 Mask",
+      "description": "High filtration respiratory mask.",
+      "price": 100,
+      "category": "PPE",
+      "stock": 300,
+      "tags": [
+        "face mask",
+        "protection",
+        "corona"
+      ],
+      "image": "/images/ppe-1.jpg"
+    },
+    {
+      "id": "ppe-4",
+      "name": "Hand Sanitizer",
+      "description": "Alcohol based sanitizer.",
+      "price": 100,
+      "category": "PPE",
+      "stock": 400,
+      "variants": [
+        "500ml",
+        "100ml",
+        "500ml"
+      ],
+      "tags": [
+        "alcohol",
+        "clean"
+      ],
+      "image": "/images/ppe-4.jpg"
+    },
+    {
+      "id": "baby-1",
+      "name": "Pampers Diapers",
+      "description": "Soft & dry baby diapers.",
+      "price": 800,
+      "category": "Baby Care",
+      "stock": 100,
+      "variants": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "tags": [
+        "nappy"
+      ],
+      "image": "/images/baby-1.jpg"
+    },
+    {
+      "id": "wom-1",
+      "name": "Whisper Ultra Clean",
+      "description": "Sanitary napkins with wings.",
+      "price": 150,
+      "category": "Women Care",
+      "stock": 200,
+      "variants": [
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "tags": [
+        "pads",
+        "period"
+      ],
+      "image": "/images/wom-1.jpg"
+    },
+    {
+      "id": "dia-1",
+      "name": "Glucometer",
+      "description": "Blood glucose monitoring system.",
+      "price": 800,
+      "category": "Diabetes",
+      "stock": 50,
+      "tags": [
+        "sugar",
+        "test"
+      ],
+      "image": "/images/dia-1.jpg"
+    },
+    {
+      "id": "misc-1",
+      "name": "Digital Thermometer",
+      "description": "Quick and accurate reading.",
+      "price": 250,
+      "category": "Devices",
+      "stock": 150,
+      "tags": [
+        "fever",
+        "check"
+      ],
+      "image": "/images/misc-1.jpg"
+    },
+    {
+      "id": "sup-1",
+      "name": "Whey Protein",
+      "description": "Muscle building protein powder.",
+      "price": 2500,
+      "category": "Supplements",
+      "stock": 20,
+      "variants": [
+        "Chocolate",
+        "Vanilla"
+      ],
+      "tags": [
+        "gym",
+        "muscle"
+      ],
+      "image": "/images/sup-1.jpg"
+    },
+    {
+      "id": "sup-3",
+      "name": "Vitamin C 500mg",
+      "description": "Chewable vitamin c tablets.",
+      "price": 40,
+      "category": "Supplements",
+      "stock": 500,
+      "tags": [
+        "immunity",
+        "skin"
+      ],
+      "image": "/images/sup-3.jpg"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD-1765130854551",
+      "userId": "9876543210",
+      "pharmacyId": "p1",
+      "driverId": null,
+      "items": [
+        {
+          "medicineName": "Paracetamol",
+          "quantity": 1,
+          "unitPrice": 30
+        }
+      ],
+      "status": "placed",
+      "timestamp": 1765130854552
+    },
+    {
+      "id": "ORD-1765131094859",
+      "userId": "9876543210",
+      "pharmacyId": "p1",
+      "driverId": null,
+      "items": [
+        {
+          "medicineName": "Paracetamol",
+          "quantity": 2,
+          "unitPrice": 30
+        }
+      ],
+      "status": "placed",
+      "timestamp": 1765131094859
+    }
+  ]
+}

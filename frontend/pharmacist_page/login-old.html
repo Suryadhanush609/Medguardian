@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - MedGuardian Pharmacist Portal</title>
+    <link rel="stylesheet" href="styles/variables.css">
+    <link rel="stylesheet" href="styles/reset.css">
+    <link rel="stylesheet" href="styles/global.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <style>
+        body {
+            background-color: var(--bg-secondary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        .login-card {
+            background: white;
+            padding: 2rem;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .login-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .logo-container {
+            margin-bottom: 1rem;
+        }
+
+        .logo-icon {
+            width: 48px;
+            height: 48px;
+            background: var(--primary-color);
+            color: white;
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.5rem;
+            margin: 0 auto;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="login-card">
+        <div class="login-header">
+            <div class="logo-container">
+                <div class="logo-icon">M</div>
+            </div>
+            <h2>Pharmacist Portal</h2>
+            <p class="text-secondary">Sign in to access your dashboard</p>
+        </div>
+
+        <form id="login-form">
+            <div class="form-group">
+                <label class="form-label">Email</label>
+                <input type="email" name="email" class="form-input" placeholder="Enter your email" required
+                    value="anil.pharma@example.com">
+            </div>
+            <div class="form-group">
+                <label class="form-label">Password</label>
+                <div style="position: relative;">
+                    <input type="password" name="password" id="password" class="form-input" placeholder="Enter password"
+                        required value="password123">
+                    <span id="toggle-password"
+                        style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); cursor: pointer; opacity: 0.7;">👁️</span>
+                </div>
+            </div>
+            <button type="submit" class="button button-primary" style="width: 100%;">Sign In</button>
+        </form>
+
+        <div id="error-message"
+            style="color: var(--danger-color); text-align: center; margin-top: 1rem; font-size: 0.9rem; display: none;">
+        </div>
+
+        <div style="margin-top: 1.5rem; text-align: center; border-top: 1px solid #e0e0e0; padding-top: 1.5rem;">
+            <p style="color: #666; font-size: 0.9rem; margin-bottom: 0.5rem;">New to MedGuardian?</p>
+            <a href="register.html" style="color: #0066cc; text-decoration: none; font-weight: bold;">Create Pharmacist Account</a>
+        </div>
+    </div>
+
+    <script src="js/utils.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/modals.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('login-form');
+            const errorEl = document.getElementById('error-message');
+            const toggleBtn = document.getElementById('toggle-password');
+            const passwordInput = document.getElementById('password');
+
+            // Check if already logged in
+            if (storage.get('currentUser')) {
+                window.location.href = 'index.html';
+            }
+
+            // Toggle password
+            toggleBtn.addEventListener('click', () => {
+                if (passwordInput.type === 'password') {
+                    passwordInput.type = 'text';
+                    toggleBtn.textContent = '🔒';
+                } else {
+                    passwordInput.type = 'password';
+                    toggleBtn.textContent = '👁️';
+                }
+            });
+
+            // Handle login
+            form.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                const email = form.email.value;
+                const password = form.password.value;
+
+                errorEl.style.display = 'none';
+                const btn = form.querySelector('button');
+                const originalText = btn.textContent;
+                btn.disabled = true;
+                btn.textContent = 'Signing in...';
+
+                try {
+                    // Check if api exists
+                    if (typeof api === 'undefined' || !api.login) {
+                        throw new Error('API not loaded. Please refresh the page.');
+                    }
+                    
+                    // Use api.login from api.js
+                    const response = await api.login(email, password);
+                    if (response.success) {
+                        // DEFENSIVE PROGRAMMING: Hardening Profile Persistence
+                        // Check if we already have a valid profile saved.
+                        const existingProfile = storage.get('userProfile');
+
+                        // Define what constitutes a "valid" profile.
+                        // We check if it exists and has a name that isn't one of the known defaults/errors.
+                        const isValidProfile = existingProfile &&
+                            existingProfile.name &&
+                            existingProfile.name !== 'MedGuardian Pharmacist' &&
+                            existingProfile.name !== 'Dr. Sarah Johnson';
+
+                        if (isValidProfile) {
+                            console.log('Valid local profile found, preserving it:', existingProfile.name);
+                            // Merge critical session info but KEEP profile data
+                            const sessionUser = {
+                                ...response.user,
+                                ...existingProfile
+                            };
+                            storage.set('currentUser', sessionUser);
+                        } else {
+                            console.log('No valid custom profile found, using login defaults.');
+                            storage.set('currentUser', response.user);
+
+                            // Only set default profile if completely missing
+                            if (!existingProfile) {
+                                storage.set('userProfile', {
+                                    ...response.user,
+                                    role: 'Pharmacy Manager',
+                                    avatar: 'MP',
+                                    phone: '+91 98765 43210',
+                                    location: 'Hyderabad, India'
+                                });
+                            }
+                        }
+
+                        if (typeof notification !== 'undefined' && notification.success) {
+                            notification.success('Login successful', 'Welcome Back');
+                        }
+                        setTimeout(() => {
+                            window.location.href = 'index.html';
+                        }, 1000);
+                    } else {
+                        throw new Error(response.message || 'Login failed');
+                    }
+                } catch (error) {
+                    console.error('Login error:', error);
+                    errorEl.textContent = error.message || 'Invalid email or password';
+                    errorEl.style.display = 'block';
+                } finally {
+                    btn.disabled = false;
+                    btn.textContent = originalText;
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "medguardian-user",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "User-facing web application for MedGuardian Medicine Delivery System",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "tesseract.js": "^6.0.1"
+  }
+}
